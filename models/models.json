@@ -1,0 +1,45 @@
+[
+  {
+    "name": "YOLO11s Drone",
+    "file": "drone-field.onnx",
+    "size": [640, 640],
+    "format": "yolo",
+    "classes": {"0": "Drone"},
+    "threshold": 0.38,
+    "stride": 1,
+    "tiles": true
+  },
+  {
+    "name": "YOLO26s Drone",
+    "file": "drone-yolo26s-1280.onnx",
+    "size": [1280, 1280],
+    "format": "yolo",
+    "classes": {"0": "Drone"},
+    "threshold": 0.23,
+    "stride": 4,
+    "detail_only": true,
+    "tiles": false
+  },
+  {
+    "name": "YOLOv8n COCO",
+    "playback": {"name": "YOLOX-S COCO", "file": "car-yolox-coco.onnx", "format": "yolox", "size": [640,640], "threshold": 0.35},
+    "file": "car-yolov8n-coco.onnx",
+    "size": [480, 640],
+    "format": "yolo",
+    "classes": {"2": "Car"},
+    "threshold": 0.34,
+    "stride": 1,
+    "tiles": false
+  },
+  {
+    "name": "YOLO11s VisDrone",
+    "playback": {"threshold": 0.34},
+    "file": "car-yolo11s-visdrone.onnx",
+    "size": [544, 960],
+    "format": "yolo",
+    "classes": {"3": "Car"},
+    "threshold": 0.20,
+    "stride": 2,
+    "tiles": true
+  }
+]

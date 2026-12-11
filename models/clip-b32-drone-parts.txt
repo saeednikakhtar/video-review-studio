@@ -1,0 +1,14 @@
+CLIP ViT-B/32 prompt order for clip-b32-drone-parts.npy.
+Rows are L2-normalized text embeddings from the quantized Xenova export
+at revision 6b7c523703ae26e39be4b03774966f8571c7f523.
+
+Drone components
+a close-up of a quadcopter propeller motor attached to an arm
+one motor of a drone with a blurry spinning propeller
+a drone engine rotor with a round dark propeller hub
+a cropped photo of a drone arm and a propeller
+
+Passenger cars
+a passenger car with wheels and windows on a road
+a parked car from the side with tires and windshield
+a car from above with roof and visible windshield

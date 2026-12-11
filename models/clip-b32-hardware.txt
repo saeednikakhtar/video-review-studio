@@ -1,0 +1,9 @@
+CLIP ViT-B/32 text prompts, in the order stored in clip-b32-hardware.npy.
+Same quantized text encoder and normalization as clip-b32-prompts.npy.
+
+a handheld radio control transmitter with joysticks and an antenna
+a person holding a remote controller with two thumb sticks in their hands
+a close-up photograph of hands operating a radio control handset
+a close-up photograph of a blurry vertical railing or a metal post
+an isolated mechanical part or the edge of a propeller blade
+an out of focus background with straight metal bars

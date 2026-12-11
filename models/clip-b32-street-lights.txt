@@ -1,0 +1,6 @@
+CLIP ViT-B/32 text prompts, in the order stored in clip-b32-street-lights.npy.
+Same quantized text encoder and normalization as clip-b32-prompts.npy.
+
+a photograph of street lights hanging from an overhead wire
+a street lighting pole with a row of lamps against the bright sky
+overhead lamps on a crossbar mounted on a tall pole in a parking lot

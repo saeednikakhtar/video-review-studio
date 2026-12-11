@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#101616">
+    <title>Test videos · Video Review Studio</title>
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="/styles.css">
+    <link rel="stylesheet" href="/live.css">
+    <script defer src="/live.js"></script>
+    <script defer src="/test-library.js"></script>
+  </head>
+  <body class="live-app">
+    <a class="skip" href="#workspace">Skip to workspace</a>
+    <header class="top">
+      <div class="top-inner">
+        <a class="brand" href="/">
+          <span class="brand-icon" aria-hidden="true">
+            <i></i>
+            <i></i>
+            <i></i>
+            <i></i>
+            <b></b>
+          </span>
+          <span>Video Review <strong>Studio</strong>
+          </span>
+        </a>
+        <nav class="studio-nav" aria-label="Workspace">
+          <a href="/">Assignments</a>
+          <a href="/tests" aria-current="page">Test videos</a>
+          <a href="/live">Live webcam</a>
+        </nav>
+      </div>
+    </header>
+    <main id="workspace" class="shell tests-workspace">
+      <div class="workspace-title">
+        <h1>Test videos</h1>
+        <label for="live-file" class="upload-button">Upload video<input id="live-file" type="file" accept=".mp4,.m4v,.mov,.webm,video/mp4,video/webm">
+        </label>
+      </div>
+      <div class="shelf-layout">
+        <aside class="clip-shelf" aria-labelledby="shelf-title">
+          <div class="shelf-head">
+            <h2 id="shelf-title">Video library</h2>
+            <output id="library-count" class="mono" aria-live="polite">…</output>
+          </div>
+          <label class="sr" for="clip-search">Search video library</label>
+          <input id="clip-search" type="search" placeholder="Search videos" autocomplete="off">
+          <div class="library-list" id="library-list" aria-label="Test recordings"></div>
+          <p id="library-empty" class="shelf-note" hidden>No matching videos.</p>
+        </aside>
+        <div class="shelf-player">
+          <div id="library-live-pane">
+            <p id="live-error" class="error" role="alert" hidden></p>
+            <section class="live-player-panel" aria-labelledby="input-title">
+              <div class="live-head">
+                <h2 id="input-title">Video preview</h2>
+                <div class="live-player-actions">
+                  <span class="mono" id="live-position">—</span>
+                  <button class="quiet" type="button" id="live-fullscreen" disabled>Fullscreen</button>
+                </div>
+              </div>
+              <div class="screen live-screen live-stage" id="live-stage">
+                <video id="live-player" controls controlslist="nofullscreen" playsinline preload="metadata" aria-labelledby="input-title" hidden></video>
+                <canvas id="live-output" aria-hidden="true" hidden></canvas>
+                <p id="live-no-source">Choose a library clip or upload a video.</p>
+              </div>
+            </section>
+          </div>
+        </div>
+      </div>
+    </main>
+  </body>
+</html>

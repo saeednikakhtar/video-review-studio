@@ -1,0 +1,23 @@
+CLIP ViT-B/32 prompt order for clip-b32-prompts.npy.
+Rows are L2-normalized text embeddings from the quantized Xenova export
+at revision 6b7c523703ae26e39be4b03774966f8571c7f523.
+
+Aircraft
+a photograph of a flying quadcopter drone with propellers
+a photograph of a remote-controlled fixed-wing airplane in flight
+a small unmanned aircraft in flight photographed from the air
+
+Road vehicles
+a photograph of a passenger car driving on a road
+an aerial photo looking down at a car driving on a road
+a photo of a car with its headlights on at night
+a photo of a truck, van or bus on a road
+
+Background
+a photo of tree branches and bushes outdoors
+a photo of tracks and shadows on a snowy field
+a photo of an empty asphalt road surface and roadside vegetation
+a photo of buildings, fences and street lights at night
+a photo of reflections and blurry streaks of light at night
+a closeup photo of a cable, railing or fence
+a photo of blurry countryside seen from above

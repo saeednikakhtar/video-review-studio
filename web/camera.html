@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#101616">
+    <title>Live webcam · Video Review Studio</title>
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="/styles.css">
+    <link rel="stylesheet" href="/live.css">
+    <script defer src="/live.js"></script>
+  </head>
+  <body class="live-app">
+    <a class="skip" href="#workspace">Skip to workspace</a>
+    <header class="top">
+      <div class="top-inner">
+        <a class="brand" href="/">
+          <span class="brand-icon" aria-hidden="true">
+            <i></i>
+            <i></i>
+            <i></i>
+            <i></i>
+            <b></b>
+          </span>
+          <span>Video Review <strong>Studio</strong>
+          </span>
+        </a>
+        <nav class="studio-nav" aria-label="Workspace">
+          <a href="/">Assignments</a>
+          <a href="/tests">Test videos</a>
+          <a href="/live" aria-current="page">Live webcam</a>
+        </nav>
+      </div>
+    </header>
+    <main class="shell camera-workspace" id="workspace">
+      <div class="workspace-title">
+        <h1>Live webcam</h1>
+        <button class="primary" type="button" id="live-camera" disabled aria-pressed="false">Start webcam</button>
+      </div>
+      <p id="live-error" class="error" role="alert" hidden></p>
+      <section class="live-player-panel" aria-labelledby="input-title">
+        <div class="live-head">
+          <h2 id="input-title">Camera preview</h2>
+          <div class="live-player-actions">
+            <span class="mono" id="live-position">—</span>
+            <button class="quiet" type="button" id="live-fullscreen" disabled>Fullscreen</button>
+          </div>
+        </div>
+        <div class="screen live-screen live-stage" id="live-stage">
+          <video id="live-player" controls controlslist="nofullscreen" playsinline preload="metadata" aria-labelledby="input-title" hidden></video>
+          <canvas id="live-output" aria-hidden="true" hidden></canvas>
+          <p id="live-no-source">Start the webcam to see its live picture.</p>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>

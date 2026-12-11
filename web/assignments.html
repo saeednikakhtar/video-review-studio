@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#101616">
+    <title>Assignment review · Turn update · Video Review Studio</title>
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="/styles.css">
+    <link rel="stylesheet" href="/live.css">
+    <script defer src="/file-playback.js"></script>
+    <script defer src="/live.js"></script>
+  </head>
+  <body class="live-app">
+    <a class="skip" href="#workspace">Skip to workspace</a>
+    <header class="top">
+      <div class="top-inner">
+        <a class="brand" href="/">
+          <span class="brand-icon" aria-hidden="true">
+            <i></i>
+            <i></i>
+            <i></i>
+            <i></i>
+            <b></b>
+          </span>
+          <span>Video Review <strong>Studio</strong>
+          </span>
+        </a>
+        <nav class="studio-nav" aria-label="Workspace">
+          <a href="/" aria-current="page">Assignments</a>
+          <a href="/tests">Test videos</a>
+          <a href="/live">Live webcam</a>
+        </nav>
+      </div>
+    </header>
+    <main class="shell recording-workspace" id="workspace">
+      <div class="workspace-title">
+        <h1>Assignment review</h1>
+      </div>
+      <div class="primary-clip-grid" role="group" aria-label="Select an assignment video">
+        <button class="primary-clip" type="button" data-clip="VideoTest01" data-frames="1193" data-fps="30.0" data-source="/clips/VideoTest01.mp4" data-poster="/clips/VideoTest01.jpg" aria-pressed="true">
+          <img src="/clips/VideoTest01.jpg" alt="" width="384" height="216">
+          <span>
+            <strong>VideoTest01</strong>
+            <small>Lower-noise recording</small>
+          </span>
+          <span class="clip-play" aria-hidden="true">▶</span>
+        </button>
+        <button class="primary-clip" type="button" data-clip="VideoTest02" data-frames="1193" data-fps="30.0" data-source="/clips/VideoTest02.mp4" data-poster="/clips/VideoTest02.jpg" aria-pressed="false">
+          <img src="/clips/VideoTest02.jpg" alt="" width="384" height="216">
+          <span>
+            <strong>VideoTest02</strong>
+            <small>Higher-noise recording</small>
+          </span>
+          <span class="clip-play" aria-hidden="true">▶</span>
+        </button>
+      </div>
+      <div id="assignment-live-pane">
+        <p id="live-error" class="error" role="alert" hidden></p>
+        <section class="assignment-player" aria-labelledby="input-title">
+          <div class="live-head">
+            <h2 id="input-title">VideoTest01</h2>
+            <div class="live-player-actions">
+              <span class="mono" id="live-position">—</span>
+              <button class="quiet" type="button" id="live-fullscreen" disabled>Fullscreen</button>
+            </div>
+          </div>
+          <div class="screen live-screen live-stage" id="live-stage">
+            <video id="live-player" controls controlslist="nofullscreen" playsinline preload="metadata" aria-labelledby="input-title" poster="/clips/VideoTest01.jpg" src="/clips/VideoTest01.mp4"></video>
+            <canvas id="live-output" aria-hidden="true" hidden></canvas>
+            <p id="live-no-source" hidden>Choose an assignment video.</p>
+          </div>
+        </section>
+      </div>
+    </main>
+  </body>
+</html>
