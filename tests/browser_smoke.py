@@ -93,9 +93,11 @@ def main():
 
         player.evaluate("(v) => v.pause()")
         page.evaluate("window.observedLabels.clear()")
-        with page.expect_response(detector_replied, timeout=20000):
-            page.locator("#live-file").set_input_files(args.upload)
-        assert player.evaluate("(v) => !v.paused && v.currentSrc.startsWith('blob:')")
+        page.locator("#live-file").set_input_files(args.upload)
+        page.wait_for_function("""() => {
+            const v = document.querySelector('#live-player');
+            return v.currentSrc.startsWith('blob:') && !v.paused && v.currentTime > 0;
+        }""", timeout=20000)
         confirm_overlay("Drone")
         print("Upload: plays and detects on the video", flush=True)
 
