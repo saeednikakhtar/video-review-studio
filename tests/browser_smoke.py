@@ -10,6 +10,8 @@ from playwright.sync_api import expect, sync_playwright
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--url", default="http://127.0.0.1:8877")
+    parser.add_argument("--library-clip", default="Close quadcopter against the sky",
+                        help="Title of a library video containing a visible drone")
     parser.add_argument("--upload", type=Path, required=True, help="Short video containing a visible drone")
     parser.add_argument("--camera", type=Path, required=True, help="Y4M input containing a visible drone")
     parser.add_argument("--chromium", type=Path, help="Use an existing Chromium-based browser")
@@ -85,7 +87,7 @@ def main():
 
         page.goto(f"{url}/tests", wait_until="networkidle")
         with page.expect_response(detector_replied, timeout=20000):
-            page.get_by_role("button", name="Close quadcopter against the sky").click()
+            page.get_by_role("button", name=args.library_clip).click()
         confirm_overlay("Drone")
         print("Library: selected clip autoplays and draws detections", flush=True)
 

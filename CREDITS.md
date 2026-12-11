@@ -18,3 +18,5 @@ The weights and prompt arrays are local data. The `models/` directory in this ch
 ## Recordings
 
 The two assignment recordings were provided with the assignment. Keep any terms and credits for additional library clips with the local media.
+
+`examples/mini-orbit.mp4` is a silent MP4 conversion of Wikideas1's DJI Mini 2 360 view video, dedicated to the public domain under CC0 1.0. [Source](https://commons.wikimedia.org/wiki/File:DJI_Mini_2_360_view_video.webm)

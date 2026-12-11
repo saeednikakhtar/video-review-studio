@@ -6,6 +6,9 @@ A local dashboard for detecting and tracking drones and passenger cars. Assignme
 
 ## Run on Windows
 
+For the separate asset archive and installation steps, see [Asset setup](ASSET-SETUP.md).
+The repository includes a small [drone clip](examples/mini-orbit.mp4) for a quick upload check.
+
 The prepared workstation copy starts with `Start-Video-Review.cmd`. For a new checkout, use 64-bit Python 3.12 and place the supplied model files in `.local/models/` and the supplied clips in `.local/samples/`. The directories may point to existing files. The model directory needs the ONNX files and the CLIP prompt arrays. In the samples directory, keep the full-resolution recordings in `originals/`, the playback copies at the top level, and the library videos and their `index.json` in `library/`.
 
 ```powershell

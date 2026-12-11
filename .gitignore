@@ -10,6 +10,7 @@ __pycache__/
 *.pt
 *.npy
 *.mp4
+!/examples/mini-orbit.mp4
 *.mov
 *.mkv
 *.avi
